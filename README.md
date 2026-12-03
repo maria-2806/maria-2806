@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 The ancestor of all domestic cats is the African Wild Cat which still exists today.
+🐾 A cat uses its whiskers for measuring distances.  The whiskers of a cat are capable of registering very small changes in air pressure.
 <!--END_SECTION:catfact-->
 
 
