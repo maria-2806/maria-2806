@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 Purring does not always indicate that a cat is happy and healthy - some cats will purr loudly when they are terrified or in pain.
+🐾 The domestic cat is the only species able to hold its tail vertically while walking. You can also learn about your cat's present state of mind by observing the posture of his tail.
 <!--END_SECTION:catfact-->
 
 
