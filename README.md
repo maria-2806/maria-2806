@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 Most cats had short hair until about 100 years ago, when it became fashionable to own cats and experiment with breeding.
+🐾 A commemorative tower was built in Scotland for a cat named Towser, who caught nearly 30,000 mice in her lifetime.
 <!--END_SECTION:catfact-->
 
 
