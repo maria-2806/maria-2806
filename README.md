@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 A commemorative tower was built in Scotland for a cat named Towser, who caught nearly 30,000 mice in her lifetime.
+🐾 Both humans and cats have identical regions in the brain responsible for emotion.
 <!--END_SECTION:catfact-->
 
 
