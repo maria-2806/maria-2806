@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 Both humans and cats have identical regions in the brain responsible for emotion.
+🐾 Fossil records from two million years ago show evidence of jaguars.
 <!--END_SECTION:catfact-->
 
 
