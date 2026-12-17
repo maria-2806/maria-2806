@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 It has been scientifically proven that owning cats is good for our health and can decrease the occurrence of high blood pressure and other illnesses.
+🐾 Cats take between 20-40 breaths per minute.
 <!--END_SECTION:catfact-->
 
 
