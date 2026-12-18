@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 Cats take between 20-40 breaths per minute.
+🐾 Cats don’t have sweat glands over their bodies like humans do. Instead, they sweat only through their paws.
 <!--END_SECTION:catfact-->
 
 
