@@ -64,7 +64,7 @@
 <img src="https://i.pinimg.com/originals/b5/65/bd/b565bd72e790101714b9a35fd490eec4.gif" width="100px" align="right" />
 
 <!--START_SECTION:catfact-->
-🐾 Cats don’t have sweat glands over their bodies like humans do. Instead, they sweat only through their paws.
+🐾 A sexually-active feral tom-cat \owns\" an area of about three square miles and \""sprays\"" to mark his territory with strong smelling urine."""
 <!--END_SECTION:catfact-->
 
 
